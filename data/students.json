@@ -1,0 +1,200 @@
+[
+  {
+    "id": 1,
+    "name": "Emma Thompson",
+    "age": 15,
+    "grade": "10th",
+    "teacherId": 1
+  },
+  {
+    "id": 2,
+    "name": "Liam Garcia",
+    "age": 16,
+    "grade": "11th",
+    "teacherId": 1
+  },
+  {
+    "id": 3,
+    "name": "Olivia Martinez",
+    "age": 14,
+    "grade": "9th",
+    "teacherId": 1
+  },
+  {
+    "id": 4,
+    "name": "Noah Rodriguez",
+    "age": 15,
+    "grade": "10th",
+    "teacherId": 1
+  },
+  { "id": 5, "name": "Ava Wilson", "age": 16, "grade": "11th", "teacherId": 1 },
+  {
+    "id": 6,
+    "name": "Isabella Anderson",
+    "age": 17,
+    "grade": "12th",
+    "teacherId": 1
+  },
+  {
+    "id": 7,
+    "name": "Sophia Taylor",
+    "age": 15,
+    "grade": "10th",
+    "teacherId": 2
+  },
+  {
+    "id": 8,
+    "name": "Lucas Thomas",
+    "age": 14,
+    "grade": "9th",
+    "teacherId": 2
+  },
+  {
+    "id": 9,
+    "name": "Mia Hernandez",
+    "age": 16,
+    "grade": "11th",
+    "teacherId": 2
+  },
+  {
+    "id": 10,
+    "name": "Ethan Moore",
+    "age": 15,
+    "grade": "10th",
+    "teacherId": 2
+  },
+  {
+    "id": 11,
+    "name": "Charlotte Jackson",
+    "age": 17,
+    "grade": "12th",
+    "teacherId": 2
+  },
+  {
+    "id": 12,
+    "name": "Mason White",
+    "age": 14,
+    "grade": "9th",
+    "teacherId": 2
+  },
+  {
+    "id": 13,
+    "name": "Amelia Harris",
+    "age": 16,
+    "grade": "11th",
+    "teacherId": 3
+  },
+  {
+    "id": 14,
+    "name": "James Martin",
+    "age": 15,
+    "grade": "10th",
+    "teacherId": 3
+  },
+  {
+    "id": 15,
+    "name": "Harper Lewis",
+    "age": 14,
+    "grade": "9th",
+    "teacherId": 3
+  },
+  {
+    "id": 16,
+    "name": "Evelyn Clark",
+    "age": 16,
+    "grade": "11th",
+    "teacherId": 3
+  },
+  {
+    "id": 17,
+    "name": "Alexander Walker",
+    "age": 15,
+    "grade": "10th",
+    "teacherId": 3
+  },
+  {
+    "id": 18,
+    "name": "Abigail Hall",
+    "age": 17,
+    "grade": "12th",
+    "teacherId": 3
+  },
+  {
+    "id": 19,
+    "name": "Benjamin Young",
+    "age": 14,
+    "grade": "9th",
+    "teacherId": 4
+  },
+  {
+    "id": 20,
+    "name": "Evelyn Allen",
+    "age": 16,
+    "grade": "11th",
+    "teacherId": 4
+  },
+  {
+    "id": 21,
+    "name": "Henry King",
+    "age": 15,
+    "grade": "10th",
+    "teacherId": 4
+  },
+  {
+    "id": 22,
+    "name": "Scarlett Wright",
+    "age": 17,
+    "grade": "12th",
+    "teacherId": 4
+  },
+  {
+    "id": 23,
+    "name": "Sebastian Scott",
+    "age": 14,
+    "grade": "9th",
+    "teacherId": 4
+  },
+  {
+    "id": 24,
+    "name": "Grace Green",
+    "age": 16,
+    "grade": "11th",
+    "teacherId": 4
+  },
+  {
+    "id": 25,
+    "name": "Jack Baker",
+    "age": 15,
+    "grade": "10th",
+    "teacherId": 5
+  },
+  {
+    "id": 26,
+    "name": "Chloe Adams",
+    "age": 14,
+    "grade": "9th",
+    "teacherId": 5
+  },
+  {
+    "id": 27,
+    "name": "Daniel Nelson",
+    "age": 16,
+    "grade": "11th",
+    "teacherId": 5
+  },
+  {
+    "id": 28,
+    "name": "Lily Carter",
+    "age": 15,
+    "grade": "10th",
+    "teacherId": 5
+  },
+  {
+    "id": 29,
+    "name": "Matthew Mitchell",
+    "age": 17,
+    "grade": "12th",
+    "teacherId": 5
+  },
+  { "id": 30, "name": "Zoe Perez", "age": 14, "grade": "9th", "teacherId": 5 }
+]

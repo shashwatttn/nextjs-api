@@ -1,0 +1,123 @@
+.wrapper {
+  background: var(--clr-surface);
+  border: 1px solid var(--clr-border);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.1rem 1.4rem;
+  border-bottom: 1px solid var(--clr-border);
+}
+
+.title {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.subtitle {
+  font-size: 0.8rem;
+  color: var(--clr-muted);
+  margin-top: 0.1rem;
+}
+
+.closeBtn {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--clr-muted);
+  font-size: 1rem;
+  transition:
+    background var(--dur) var(--ease),
+    color var(--dur) var(--ease);
+}
+
+.closeBtn:hover {
+  background: #fef2f2;
+  color: var(--clr-danger);
+}
+
+.scroll {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+}
+
+.table thead tr {
+  background: var(--clr-bg);
+}
+
+.table th {
+  padding: 0.75rem 1.1rem;
+  text-align: left;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--clr-muted);
+  border-bottom: 1px solid var(--clr-border);
+  white-space: nowrap;
+}
+
+.table tbody tr {
+  border-bottom: 1px solid var(--clr-border);
+  transition: background var(--dur) var(--ease);
+}
+
+.table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.table tbody tr:hover {
+  background: #f8faff;
+}
+
+.table td {
+  padding: 0.75rem 1.1rem;
+  color: var(--clr-text);
+  vertical-align: middle;
+}
+
+.idCell {
+  font-size: 0.78rem;
+  color: var(--clr-subtle);
+  font-variant-numeric: tabular-nums;
+}
+
+.nameCell {
+  font-weight: 600;
+}
+
+.gradeCell {
+  display: inline-block;
+  padding: 0.15rem 0.55rem;
+  background: #ede9fe;
+  color: var(--clr-primary);
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.monoCell {
+  font-family: ui-monospace, monospace;
+  font-size: 0.8rem;
+  color: var(--clr-muted);
+}
+
+.empty {
+  text-align: center;
+  color: var(--clr-subtle);
+  padding: 3rem 1rem;
+  font-size: 0.9rem;
+}

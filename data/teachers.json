@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Mr. John Smith",
+    "subject": "Mathematics",
+    "email": "john.smith@school.edu"
+  },
+  {
+    "id": 2,
+    "name": "Ms. Emily Johnson",
+    "subject": "Physics",
+    "email": "emily.johnson@school.edu"
+  },
+  {
+    "id": 3,
+    "name": "Mr. Michael Brown",
+    "subject": "Chemistry",
+    "email": "michael.brown@school.edu"
+  },
+  {
+    "id": 4,
+    "name": "Ms. Sophia Williams",
+    "subject": "Biology",
+    "email": "sophia.williams@school.edu"
+  },
+  {
+    "id": 5,
+    "name": "Mr. David Lee",
+    "subject": "English Literature",
+    "email": "david.lee@school.edu"
+  },
+  {
+    "name": "Ms. Test Teacher",
+    "subject": "History`",
+    "email": "test@school.edu",
+    "id": 6
+  },
+  {
+    "name": "Shahswat Singh",
+    "subject": "C++",
+    "email": "imshaswatsingh@gmail.com",
+    "id": 7
+  }
+]
